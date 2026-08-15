@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pydantic-settings
+sqlalchemy
+psycopg[binary]
+alembic
+pwdlib[argon2]
+PyJWT
+email-validator
+python-multipart
+Pillow
+httpx2
